@@ -1,0 +1,26 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace_dashboards",
+  "data": {
+    "items": [
+      {
+        "id": "map",
+        "icon": "mdi:map",
+        "title": "Карта",
+        "url_path": "map",
+        "show_in_sidebar": true,
+        "mode": "storage",
+        "require_admin": false
+      },
+      {
+        "id": "smart_home",
+        "show_in_sidebar": true,
+        "title": "Smart Home",
+        "require_admin": false,
+        "mode": "storage",
+        "url_path": "smart-home"
+      }
+    ]
+  }
+}

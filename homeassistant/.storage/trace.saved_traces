@@ -1,0 +1,1069 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "trace.saved_traces",
+  "data": {
+    "automation.smart_blinds_open": [
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "121fcc68c130f28d5facffa2ff08de35",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:19:59.790092+00:00",
+            "finish": "2026-06-10T10:19:59.793741+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_blinds_open",
+          "trigger": "state of binary_sensor.bedroom_motion",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-06-10T10:19:59.790172+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.avtomatichno_otvariane_na_shchori_pri_prisstvie",
+                    "state": "on",
+                    "attributes": {
+                      "id": "smart_blinds_open",
+                      "last_triggered": "2026-06-10T10:19:51.538893+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u043e \u043e\u0442\u0432\u0430\u0440\u044f\u043d\u0435 \u043d\u0430 \u0449\u043e\u0440\u0438 \u043f\u0440\u0438 \u043f\u0440\u0438\u0441\u044a\u0441\u0442\u0432\u0438\u0435"
+                    },
+                    "last_changed": "2026-06-10T10:14:11.040557+00:00",
+                    "last_reported": "2026-06-10T10:19:51.542062+00:00",
+                    "last_updated": "2026-06-10T10:19:51.542062+00:00",
+                    "context": {
+                      "id": "01KTRGQ9VJVD3YM6ETX97E94JY",
+                      "parent_id": "01KTRGQ9VJTC4XPEM23BNPGE2S",
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "binary_sensor.bedroom_motion",
+                    "from_state": {
+                      "entity_id": "binary_sensor.bedroom_motion",
+                      "state": "off",
+                      "attributes": {
+                        "device_class": "motion",
+                        "friendly_name": "Bedroom Motion"
+                      },
+                      "last_changed": "2026-06-10T10:19:55.542387+00:00",
+                      "last_reported": "2026-06-10T10:19:55.542387+00:00",
+                      "last_updated": "2026-06-10T10:19:55.542387+00:00",
+                      "context": {
+                        "id": "01KTRGQDRPRR3Q3BFMC9Y4T3TF",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "binary_sensor.bedroom_motion",
+                      "state": "on",
+                      "attributes": {
+                        "device_class": "motion",
+                        "friendly_name": "Bedroom Motion"
+                      },
+                      "last_changed": "2026-06-10T10:19:59.789325+00:00",
+                      "last_reported": "2026-06-10T10:19:59.789325+00:00",
+                      "last_updated": "2026-06-10T10:19:59.789325+00:00",
+                      "context": {
+                        "id": "01KTRGQHXDPBQAKR97CAVHKP9G",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of binary_sensor.bedroom_motion"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-06-10T10:19:59.790201+00:00",
+                "result": {
+                  "result": true
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-06-10T10:19:59.790258+00:00",
+                "result": {
+                  "result": true,
+                  "state": 4095.0
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-06-10T10:19:59.790594+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01KTRGQHXE0XC8YMB9T0NQRKE2",
+                    "parent_id": "01KTRGQHXDPBQAKR97CAVHKP9G",
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "cover",
+                    "service": "open_cover",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "cover.smart_blinds"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "smart_blinds_open",
+            "alias": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u043e \u043e\u0442\u0432\u0430\u0440\u044f\u043d\u0435 \u043d\u0430 \u0449\u043e\u0440\u0438 \u043f\u0440\u0438 \u043f\u0440\u0438\u0441\u044a\u0441\u0442\u0432\u0438\u0435",
+            "trigger": [
+              {
+                "platform": "state",
+                "entity_id": "binary_sensor.bedroom_motion",
+                "to": "on"
+              }
+            ],
+            "condition": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.light_sensor_ldr",
+                "above": 2000
+              }
+            ],
+            "action": [
+              {
+                "target": {
+                  "entity_id": "cover.smart_blinds"
+                },
+                "action": "cover.open_cover"
+              }
+            ]
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KTRGQHXE0XC8YMB9T0NQRKE2",
+            "parent_id": "01KTRGQHXDPBQAKR97CAVHKP9G",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "121fcc68c130f28d5facffa2ff08de35",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:19:59.790092+00:00",
+            "finish": "2026-06-10T10:19:59.793741+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_blinds_open",
+          "trigger": "state of binary_sensor.bedroom_motion"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "5616f5db2b1e2a82390f98204fe3af8f",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:20:29.447697+00:00",
+            "finish": "2026-06-10T10:20:29.451445+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_blinds_open",
+          "trigger": "state of binary_sensor.bedroom_motion",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-06-10T10:20:29.447843+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.avtomatichno_otvariane_na_shchori_pri_prisstvie",
+                    "state": "on",
+                    "attributes": {
+                      "id": "smart_blinds_open",
+                      "last_triggered": "2026-06-10T10:19:59.790415+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u043e \u043e\u0442\u0432\u0430\u0440\u044f\u043d\u0435 \u043d\u0430 \u0449\u043e\u0440\u0438 \u043f\u0440\u0438 \u043f\u0440\u0438\u0441\u044a\u0441\u0442\u0432\u0438\u0435"
+                    },
+                    "last_changed": "2026-06-10T10:14:11.040557+00:00",
+                    "last_reported": "2026-06-10T10:19:59.793453+00:00",
+                    "last_updated": "2026-06-10T10:19:59.793453+00:00",
+                    "context": {
+                      "id": "01KTRGQHXE0XC8YMB9T0NQRKE2",
+                      "parent_id": "01KTRGQHXDPBQAKR97CAVHKP9G",
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "binary_sensor.bedroom_motion",
+                    "from_state": {
+                      "entity_id": "binary_sensor.bedroom_motion",
+                      "state": "off",
+                      "attributes": {
+                        "device_class": "motion",
+                        "friendly_name": "Bedroom Motion"
+                      },
+                      "last_changed": "2026-06-10T10:20:15.895883+00:00",
+                      "last_reported": "2026-06-10T10:20:15.895883+00:00",
+                      "last_updated": "2026-06-10T10:20:15.895883+00:00",
+                      "context": {
+                        "id": "01KTRGR1MQJ3ZW34MVGJRQ6A0Z",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "binary_sensor.bedroom_motion",
+                      "state": "on",
+                      "attributes": {
+                        "device_class": "motion",
+                        "friendly_name": "Bedroom Motion"
+                      },
+                      "last_changed": "2026-06-10T10:20:29.447402+00:00",
+                      "last_reported": "2026-06-10T10:20:29.447402+00:00",
+                      "last_updated": "2026-06-10T10:20:29.447402+00:00",
+                      "context": {
+                        "id": "01KTRGREW74GW9D3PSWR4035KH",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of binary_sensor.bedroom_motion"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-06-10T10:20:29.447881+00:00",
+                "result": {
+                  "result": true
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-06-10T10:20:29.447903+00:00",
+                "result": {
+                  "result": true,
+                  "state": 4095.0
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-06-10T10:20:29.448190+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01KTRGREW7AKK0D2MQRF4AZ6RJ",
+                    "parent_id": "01KTRGREW74GW9D3PSWR4035KH",
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "cover",
+                    "service": "open_cover",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "cover.smart_blinds"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "smart_blinds_open",
+            "alias": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u043e \u043e\u0442\u0432\u0430\u0440\u044f\u043d\u0435 \u043d\u0430 \u0449\u043e\u0440\u0438 \u043f\u0440\u0438 \u043f\u0440\u0438\u0441\u044a\u0441\u0442\u0432\u0438\u0435",
+            "trigger": [
+              {
+                "platform": "state",
+                "entity_id": "binary_sensor.bedroom_motion",
+                "to": "on"
+              }
+            ],
+            "condition": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.light_sensor_ldr",
+                "above": 2000
+              }
+            ],
+            "action": [
+              {
+                "target": {
+                  "entity_id": "cover.smart_blinds"
+                },
+                "action": "cover.open_cover"
+              }
+            ]
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KTRGREW7AKK0D2MQRF4AZ6RJ",
+            "parent_id": "01KTRGREW74GW9D3PSWR4035KH",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "5616f5db2b1e2a82390f98204fe3af8f",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:20:29.447697+00:00",
+            "finish": "2026-06-10T10:20:29.451445+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_blinds_open",
+          "trigger": "state of binary_sensor.bedroom_motion"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "0fe96bcace759c96888deac645a6d8d3",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:20:44.868634+00:00",
+            "finish": "2026-06-10T10:20:44.872077+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_blinds_open",
+          "trigger": "state of binary_sensor.bedroom_motion",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-06-10T10:20:44.868714+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.avtomatichno_otvariane_na_shchori_pri_prisstvie",
+                    "state": "on",
+                    "attributes": {
+                      "id": "smart_blinds_open",
+                      "last_triggered": "2026-06-10T10:20:29.448059+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u043e \u043e\u0442\u0432\u0430\u0440\u044f\u043d\u0435 \u043d\u0430 \u0449\u043e\u0440\u0438 \u043f\u0440\u0438 \u043f\u0440\u0438\u0441\u044a\u0441\u0442\u0432\u0438\u0435"
+                    },
+                    "last_changed": "2026-06-10T10:14:11.040557+00:00",
+                    "last_reported": "2026-06-10T10:20:29.451138+00:00",
+                    "last_updated": "2026-06-10T10:20:29.451138+00:00",
+                    "context": {
+                      "id": "01KTRGREW7AKK0D2MQRF4AZ6RJ",
+                      "parent_id": "01KTRGREW74GW9D3PSWR4035KH",
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "binary_sensor.bedroom_motion",
+                    "from_state": {
+                      "entity_id": "binary_sensor.bedroom_motion",
+                      "state": "off",
+                      "attributes": {
+                        "device_class": "motion",
+                        "friendly_name": "Bedroom Motion"
+                      },
+                      "last_changed": "2026-06-10T10:20:33.745038+00:00",
+                      "last_reported": "2026-06-10T10:20:33.745038+00:00",
+                      "last_updated": "2026-06-10T10:20:33.745038+00:00",
+                      "context": {
+                        "id": "01KTRGRK2H5773WMXCY00ZX88X",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "binary_sensor.bedroom_motion",
+                      "state": "on",
+                      "attributes": {
+                        "device_class": "motion",
+                        "friendly_name": "Bedroom Motion"
+                      },
+                      "last_changed": "2026-06-10T10:20:44.868393+00:00",
+                      "last_reported": "2026-06-10T10:20:44.868393+00:00",
+                      "last_updated": "2026-06-10T10:20:44.868393+00:00",
+                      "context": {
+                        "id": "01KTRGRXY4XQ3Q12PWB29V632K",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of binary_sensor.bedroom_motion"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-06-10T10:20:44.868744+00:00",
+                "result": {
+                  "result": true
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-06-10T10:20:44.868762+00:00",
+                "result": {
+                  "result": true,
+                  "state": 4095.0
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-06-10T10:20:44.868989+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01KTRGRXY45K30CA3N7XQMNPRA",
+                    "parent_id": "01KTRGRXY4XQ3Q12PWB29V632K",
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "cover",
+                    "service": "open_cover",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "cover.smart_blinds"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "smart_blinds_open",
+            "alias": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u043e \u043e\u0442\u0432\u0430\u0440\u044f\u043d\u0435 \u043d\u0430 \u0449\u043e\u0440\u0438 \u043f\u0440\u0438 \u043f\u0440\u0438\u0441\u044a\u0441\u0442\u0432\u0438\u0435",
+            "trigger": [
+              {
+                "platform": "state",
+                "entity_id": "binary_sensor.bedroom_motion",
+                "to": "on"
+              }
+            ],
+            "condition": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.light_sensor_ldr",
+                "above": 2000
+              }
+            ],
+            "action": [
+              {
+                "target": {
+                  "entity_id": "cover.smart_blinds"
+                },
+                "action": "cover.open_cover"
+              }
+            ]
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KTRGRXY45K30CA3N7XQMNPRA",
+            "parent_id": "01KTRGRXY4XQ3Q12PWB29V632K",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "0fe96bcace759c96888deac645a6d8d3",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:20:44.868634+00:00",
+            "finish": "2026-06-10T10:20:44.872077+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_blinds_open",
+          "trigger": "state of binary_sensor.bedroom_motion"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "9d0a74a5e8ed88a8eb2698f40ad7ba20",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:21:02.012231+00:00",
+            "finish": "2026-06-10T10:21:02.016852+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_blinds_open",
+          "trigger": "state of binary_sensor.bedroom_motion",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-06-10T10:21:02.012295+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.avtomatichno_otvariane_na_shchori_pri_prisstvie",
+                    "state": "on",
+                    "attributes": {
+                      "id": "smart_blinds_open",
+                      "last_triggered": "2026-06-10T10:20:44.868854+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u043e \u043e\u0442\u0432\u0430\u0440\u044f\u043d\u0435 \u043d\u0430 \u0449\u043e\u0440\u0438 \u043f\u0440\u0438 \u043f\u0440\u0438\u0441\u044a\u0441\u0442\u0432\u0438\u0435"
+                    },
+                    "last_changed": "2026-06-10T10:14:11.040557+00:00",
+                    "last_reported": "2026-06-10T10:20:44.871576+00:00",
+                    "last_updated": "2026-06-10T10:20:44.871576+00:00",
+                    "context": {
+                      "id": "01KTRGRXY45K30CA3N7XQMNPRA",
+                      "parent_id": "01KTRGRXY4XQ3Q12PWB29V632K",
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "binary_sensor.bedroom_motion",
+                    "from_state": {
+                      "entity_id": "binary_sensor.bedroom_motion",
+                      "state": "off",
+                      "attributes": {
+                        "device_class": "motion",
+                        "friendly_name": "Bedroom Motion"
+                      },
+                      "last_changed": "2026-06-10T10:20:57.214065+00:00",
+                      "last_reported": "2026-06-10T10:20:57.214065+00:00",
+                      "last_updated": "2026-06-10T10:20:57.214065+00:00",
+                      "context": {
+                        "id": "01KTRGS9ZY6TX246X74KCB7DQA",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "binary_sensor.bedroom_motion",
+                      "state": "on",
+                      "attributes": {
+                        "device_class": "motion",
+                        "friendly_name": "Bedroom Motion"
+                      },
+                      "last_changed": "2026-06-10T10:21:02.011996+00:00",
+                      "last_reported": "2026-06-10T10:21:02.011996+00:00",
+                      "last_updated": "2026-06-10T10:21:02.011996+00:00",
+                      "context": {
+                        "id": "01KTRGSENVTEAYK1H4AZZ5F1N8",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of binary_sensor.bedroom_motion"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-06-10T10:21:02.012317+00:00",
+                "result": {
+                  "result": true
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-06-10T10:21:02.012345+00:00",
+                "result": {
+                  "result": true,
+                  "state": 4095.0
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-06-10T10:21:02.012568+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01KTRGSENWDS8AYAE4CKEYC69A",
+                    "parent_id": "01KTRGSENVTEAYK1H4AZZ5F1N8",
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "cover",
+                    "service": "open_cover",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "cover.smart_blinds"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "smart_blinds_open",
+            "alias": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u043e \u043e\u0442\u0432\u0430\u0440\u044f\u043d\u0435 \u043d\u0430 \u0449\u043e\u0440\u0438 \u043f\u0440\u0438 \u043f\u0440\u0438\u0441\u044a\u0441\u0442\u0432\u0438\u0435",
+            "trigger": [
+              {
+                "platform": "state",
+                "entity_id": "binary_sensor.bedroom_motion",
+                "to": "on"
+              }
+            ],
+            "condition": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.light_sensor_ldr",
+                "above": 2000
+              }
+            ],
+            "action": [
+              {
+                "target": {
+                  "entity_id": "cover.smart_blinds"
+                },
+                "action": "cover.open_cover"
+              }
+            ]
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KTRGSENWDS8AYAE4CKEYC69A",
+            "parent_id": "01KTRGSENVTEAYK1H4AZZ5F1N8",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "9d0a74a5e8ed88a8eb2698f40ad7ba20",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:21:02.012231+00:00",
+            "finish": "2026-06-10T10:21:02.016852+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_blinds_open",
+          "trigger": "state of binary_sensor.bedroom_motion"
+        }
+      },
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "63c5032200993330dee40fdcdeab1e2e",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:21:19.767022+00:00",
+            "finish": "2026-06-10T10:21:19.772049+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_blinds_open",
+          "trigger": "state of binary_sensor.bedroom_motion",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-06-10T10:21:19.767127+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.avtomatichno_otvariane_na_shchori_pri_prisstvie",
+                    "state": "on",
+                    "attributes": {
+                      "id": "smart_blinds_open",
+                      "last_triggered": "2026-06-10T10:21:02.012419+00:00",
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u043e \u043e\u0442\u0432\u0430\u0440\u044f\u043d\u0435 \u043d\u0430 \u0449\u043e\u0440\u0438 \u043f\u0440\u0438 \u043f\u0440\u0438\u0441\u044a\u0441\u0442\u0432\u0438\u0435"
+                    },
+                    "last_changed": "2026-06-10T10:14:11.040557+00:00",
+                    "last_reported": "2026-06-10T10:21:02.016537+00:00",
+                    "last_updated": "2026-06-10T10:21:02.016537+00:00",
+                    "context": {
+                      "id": "01KTRGSENWDS8AYAE4CKEYC69A",
+                      "parent_id": "01KTRGSENVTEAYK1H4AZZ5F1N8",
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "state",
+                    "entity_id": "binary_sensor.bedroom_motion",
+                    "from_state": {
+                      "entity_id": "binary_sensor.bedroom_motion",
+                      "state": "off",
+                      "attributes": {
+                        "device_class": "motion",
+                        "friendly_name": "Bedroom Motion"
+                      },
+                      "last_changed": "2026-06-10T10:21:06.067695+00:00",
+                      "last_reported": "2026-06-10T10:21:06.067695+00:00",
+                      "last_updated": "2026-06-10T10:21:06.067695+00:00",
+                      "context": {
+                        "id": "01KTRGSJMKB7N5Y54E31GFRKME",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "binary_sensor.bedroom_motion",
+                      "state": "on",
+                      "attributes": {
+                        "device_class": "motion",
+                        "friendly_name": "Bedroom Motion"
+                      },
+                      "last_changed": "2026-06-10T10:21:19.766665+00:00",
+                      "last_reported": "2026-06-10T10:21:19.766665+00:00",
+                      "last_updated": "2026-06-10T10:21:19.766665+00:00",
+                      "context": {
+                        "id": "01KTRGT00PE7K2M9YER2GKDANZ",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "attribute": null,
+                    "description": "state of binary_sensor.bedroom_motion"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-06-10T10:21:19.767172+00:00",
+                "result": {
+                  "result": true
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-06-10T10:21:19.767192+00:00",
+                "result": {
+                  "result": true,
+                  "state": 4095.0
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-06-10T10:21:19.767548+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01KTRGT00PPSXM9YDVGRHW5DGB",
+                    "parent_id": "01KTRGT00PE7K2M9YER2GKDANZ",
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "cover",
+                    "service": "open_cover",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "cover.smart_blinds"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "smart_blinds_open",
+            "alias": "\u0410\u0432\u0442\u043e\u043c\u0430\u0442\u0438\u0447\u043d\u043e \u043e\u0442\u0432\u0430\u0440\u044f\u043d\u0435 \u043d\u0430 \u0449\u043e\u0440\u0438 \u043f\u0440\u0438 \u043f\u0440\u0438\u0441\u044a\u0441\u0442\u0432\u0438\u0435",
+            "trigger": [
+              {
+                "platform": "state",
+                "entity_id": "binary_sensor.bedroom_motion",
+                "to": "on"
+              }
+            ],
+            "condition": [
+              {
+                "condition": "numeric_state",
+                "entity_id": "sensor.light_sensor_ldr",
+                "above": 2000
+              }
+            ],
+            "action": [
+              {
+                "target": {
+                  "entity_id": "cover.smart_blinds"
+                },
+                "action": "cover.open_cover"
+              }
+            ]
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KTRGT00PPSXM9YDVGRHW5DGB",
+            "parent_id": "01KTRGT00PE7K2M9YER2GKDANZ",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "63c5032200993330dee40fdcdeab1e2e",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:21:19.767022+00:00",
+            "finish": "2026-06-10T10:21:19.772049+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_blinds_open",
+          "trigger": "state of binary_sensor.bedroom_motion"
+        }
+      }
+    ],
+    "automation.smart_light_on": [
+      {
+        "extended_dict": {
+          "last_step": "action/0",
+          "run_id": "4ff84a1219b03abf1c7d35d413ee73b9",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:14:41.972909+00:00",
+            "finish": "2026-06-10T10:14:41.985240+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_light_on",
+          "trigger": "numeric state of sensor.light_sensor_ldr",
+          "trace": {
+            "trigger/0": [
+              {
+                "path": "trigger/0",
+                "timestamp": "2026-06-10T10:14:41.973071+00:00",
+                "changed_variables": {
+                  "this": {
+                    "entity_id": "automation.vkliuchvane_na_izkustveno_osvetlenie_pri_mrak",
+                    "state": "on",
+                    "attributes": {
+                      "id": "smart_light_on",
+                      "last_triggered": null,
+                      "mode": "single",
+                      "current": 0,
+                      "friendly_name": "\u0412\u043a\u043b\u044e\u0447\u0432\u0430\u043d\u0435 \u043d\u0430 \u0438\u0437\u043a\u0443\u0441\u0442\u0432\u0435\u043d\u043e \u043e\u0441\u0432\u0435\u0442\u043b\u0435\u043d\u0438\u0435 \u043f\u0440\u0438 \u043c\u0440\u0430\u043a"
+                    },
+                    "last_changed": "2026-06-10T10:14:11.040783+00:00",
+                    "last_reported": "2026-06-10T10:14:11.040783+00:00",
+                    "last_updated": "2026-06-10T10:14:11.040783+00:00",
+                    "context": {
+                      "id": "01KTRGCXB0HK9R69EFGDBXCWAB",
+                      "parent_id": null,
+                      "user_id": null
+                    }
+                  },
+                  "trigger": {
+                    "id": "0",
+                    "idx": "0",
+                    "alias": null,
+                    "platform": "numeric_state",
+                    "entity_id": "sensor.light_sensor_ldr",
+                    "below": 2000.0,
+                    "above": null,
+                    "from_state": {
+                      "entity_id": "sensor.light_sensor_ldr",
+                      "state": "2327",
+                      "attributes": {
+                        "icon": "mdi:brightness-6",
+                        "friendly_name": "Light Sensor LDR"
+                      },
+                      "last_changed": "2026-06-10T10:14:38.960205+00:00",
+                      "last_reported": "2026-06-10T10:14:38.960205+00:00",
+                      "last_updated": "2026-06-10T10:14:38.960205+00:00",
+                      "context": {
+                        "id": "01KTRGDRKG5WMXQ9NC8RM8G0Q0",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "to_state": {
+                      "entity_id": "sensor.light_sensor_ldr",
+                      "state": "1430",
+                      "attributes": {
+                        "icon": "mdi:brightness-6",
+                        "friendly_name": "Light Sensor LDR"
+                      },
+                      "last_changed": "2026-06-10T10:14:41.967608+00:00",
+                      "last_reported": "2026-06-10T10:14:41.967608+00:00",
+                      "last_updated": "2026-06-10T10:14:41.967608+00:00",
+                      "context": {
+                        "id": "01KTRGDVHFD0B3K3RQS1SFMB7X",
+                        "parent_id": null,
+                        "user_id": null
+                      }
+                    },
+                    "for": null,
+                    "description": "numeric state of sensor.light_sensor_ldr"
+                  }
+                }
+              }
+            ],
+            "condition/0": [
+              {
+                "path": "condition/0",
+                "timestamp": "2026-06-10T10:14:41.973263+00:00",
+                "result": {
+                  "result": true
+                }
+              }
+            ],
+            "condition/0/entity_id/0": [
+              {
+                "path": "condition/0/entity_id/0",
+                "timestamp": "2026-06-10T10:14:41.973417+00:00",
+                "result": {
+                  "result": true,
+                  "state": "on",
+                  "wanted_state": "on"
+                }
+              }
+            ],
+            "action/0": [
+              {
+                "path": "action/0",
+                "timestamp": "2026-06-10T10:14:41.974746+00:00",
+                "changed_variables": {
+                  "context": {
+                    "id": "01KTRGDVHMN4T0KP10YTK61KJ0",
+                    "parent_id": "01KTRGDVHFD0B3K3RQS1SFMB7X",
+                    "user_id": null
+                  }
+                },
+                "result": {
+                  "params": {
+                    "domain": "light",
+                    "service": "turn_on",
+                    "service_data": {},
+                    "target": {
+                      "entity_id": [
+                        "light.smart_led"
+                      ]
+                    }
+                  },
+                  "running_script": false
+                }
+              }
+            ]
+          },
+          "config": {
+            "id": "smart_light_on",
+            "alias": "\u0412\u043a\u043b\u044e\u0447\u0432\u0430\u043d\u0435 \u043d\u0430 \u0438\u0437\u043a\u0443\u0441\u0442\u0432\u0435\u043d\u043e \u043e\u0441\u0432\u0435\u0442\u043b\u0435\u043d\u0438\u0435 \u043f\u0440\u0438 \u043c\u0440\u0430\u043a",
+            "trigger": [
+              {
+                "platform": "numeric_state",
+                "entity_id": "sensor.light_sensor_ldr",
+                "below": 2000
+              }
+            ],
+            "condition": [
+              {
+                "condition": "state",
+                "entity_id": "binary_sensor.bedroom_motion",
+                "state": "on"
+              }
+            ],
+            "action": [
+              {
+                "target": {
+                  "entity_id": "light.smart_led"
+                },
+                "action": "light.turn_on"
+              }
+            ]
+          },
+          "blueprint_inputs": null,
+          "context": {
+            "id": "01KTRGDVHMN4T0KP10YTK61KJ0",
+            "parent_id": "01KTRGDVHFD0B3K3RQS1SFMB7X",
+            "user_id": null
+          }
+        },
+        "short_dict": {
+          "last_step": "action/0",
+          "run_id": "4ff84a1219b03abf1c7d35d413ee73b9",
+          "state": "stopped",
+          "script_execution": "finished",
+          "timestamp": {
+            "start": "2026-06-10T10:14:41.972909+00:00",
+            "finish": "2026-06-10T10:14:41.985240+00:00"
+          },
+          "domain": "automation",
+          "item_id": "smart_light_on",
+          "trigger": "numeric state of sensor.light_sensor_ldr"
+        }
+      }
+    ]
+  }
+}

@@ -1,0 +1,59 @@
+{
+  "version": 1,
+  "minor_version": 1,
+  "key": "lovelace.smart_home",
+  "data": {
+    "config": {
+      "views": [
+        {
+          "type": "sections",
+          "sections": [
+            {
+              "type": "grid",
+              "cards": [
+                {
+                  "type": "heading",
+                  "heading": "Нов раздел"
+                },
+                {
+                  "type": "gauge",
+                  "entity": "sensor.light_sensor_ldr",
+                  "max": 4096,
+                  "min": 0
+                },
+                {
+                  "type": "tile",
+                  "entity": "light.smart_led"
+                },
+                {
+                  "type": "tile",
+                  "entity": "cover.smart_blinds"
+                },
+                {
+                  "show_name": true,
+                  "show_icon": true,
+                  "type": "button",
+                  "entity": "switch.heater_relay"
+                },
+                {
+                  "show_name": true,
+                  "show_icon": true,
+                  "type": "button",
+                  "entity": "switch.alarm_relay"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.bedroom_temperature"
+                },
+                {
+                  "type": "tile",
+                  "entity": "sensor.bedroom_humidity"
+                }
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  }
+}

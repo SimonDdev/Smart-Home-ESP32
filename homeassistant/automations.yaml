@@ -1,0 +1,92 @@
+# =================================================================
+# --- АВТОМАТИЗАЦИИ (Логиката на умния дом) ---
+# Този файл се зарежда от configuration.yaml чрез "automation: !include"
+# =================================================================
+
+# ПРАВИЛО 1: "Използвай безплатното слънце" (Щорите)
+- id: 'smart_blinds_open'
+  alias: "Автоматично отваряне на щори при присъствие"
+  mode: single  # Защита от спам (игнорира нови команди, докато работи)
+  trigger:
+    # Случай А: Човек влиза в стаята (а навън вече е светло)
+    - platform: state
+      entity_id: binary_sensor.bedroom_motion
+      to: 'on'
+    # Случай Б: Човекът вече е вътре и навън се развиделява
+    - platform: numeric_state
+      entity_id: sensor.light_sensor_ldr
+      above: 2000
+  condition:
+    - condition: state
+      entity_id: binary_sensor.bedroom_motion
+      state: 'on'  # Има човек в стаята
+    - condition: numeric_state
+      entity_id: sensor.light_sensor_ldr
+      above: 2000  # Навън е светло
+    - condition: state
+      entity_id: cover.smart_blinds
+      state: 'closed'  # Завърта мотора, САМО ако щорите са затворени
+  action:
+    - service: cover.open_cover
+      target:
+        entity_id: cover.smart_blinds
+    - delay: "00:00:10"  # 10 сек принудителна пауза за успокояване на хардуера
+
+# ПРАВИЛО 2: "Не стой на тъмно" (Включване на LED)
+- id: 'smart_light_on'
+  alias: "Включване на изкуствено осветление при мрак"
+  mode: single
+  trigger:
+    # Случай А: Стъмва се, докато човекът е вътре
+    - platform: numeric_state
+      entity_id: sensor.light_sensor_ldr
+      below: 2000
+    # Случай Б: Човек влиза в стая, в която вече е тъмно
+    - platform: state
+      entity_id: binary_sensor.bedroom_motion
+      to: 'on'
+  condition:
+    - condition: state
+      entity_id: binary_sensor.bedroom_motion
+      state: 'on'  # Само ако в стаята има човек
+    - condition: numeric_state
+      entity_id: sensor.light_sensor_ldr
+      below: 2000  # И е тъмно
+  action:
+    - service: light.turn_on
+      target:
+        entity_id: light.smart_led
+
+# ПРАВИЛО 3: "Спри да хабиш ток" (Изключване на LED)
+- id: 'smart_light_off'
+  alias: "Изключване на изкуствено осветление при достатъчно светлина"
+  mode: single
+  trigger:
+    - platform: numeric_state
+      entity_id: sensor.light_sensor_ldr
+      above: 2200  # Хистерезис: гаси се над 2200, за да не мига лампата
+  action:
+    - service: light.turn_off
+      target:
+        entity_id: light.smart_led
+
+# ПРАВИЛО 4: "Пълно заспиване" (Еко режим)
+- id: 'energy_saving_mode'
+  alias: "Режим за пестене на енергия"
+  mode: single
+  trigger:
+    - platform: state
+      entity_id: binary_sensor.bedroom_motion
+      to: 'off'
+      for:
+        minutes: 5  # Изключва всичко след 5 минути празна стая
+  action:
+    - service: light.turn_off
+      target:
+        entity_id: light.smart_led
+    - service: cover.close_cover
+      target:
+        entity_id: cover.smart_blinds
+    - service: switch.turn_off
+      target:
+        entity_id: switch.heater_relay

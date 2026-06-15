@@ -1,0 +1,87 @@
+# Loads default set of integrations. Do not remove.
+default_config:
+ 
+# Load frontend themes from the themes folder
+frontend:
+  themes: !include_dir_merge_named themes
+ 
+# ВАЖНО: Автоматизациите се зареждат САМО от automations.yaml.
+# (Преди имаше втори, дублиран блок "automation:" в края на този файл - премахнат е,
+# защото дублиран ключ в YAML чупи конфигурацията / презаписва include-а.)
+automation: !include automations.yaml
+script: !include scripts.yaml
+scene: !include scenes.yaml
+ 
+mqtt:
+  # --- СЕНЗОРИ (Всички измервателни устройства) ---
+  sensor:
+    # От Платка 1 (Всекидневна)
+    - name: "Light Sensor LDR"
+      unique_id: livingroom_light_sensor_ldr
+      state_topic: "home/livingroom/light"
+      icon: "mdi:brightness-6"
+ 
+    # От Платка 2 (Спалня)
+    - name: "Bedroom Temperature"
+      unique_id: bedroom_temperature_dht22
+      state_topic: "home/bedroom/temperature"
+      unit_of_measurement: "°C"
+      device_class: temperature
+      state_class: measurement
+ 
+    - name: "Bedroom Humidity"
+      unique_id: bedroom_humidity_dht22
+      state_topic: "home/bedroom/humidity"
+      unit_of_measurement: "%"
+      device_class: humidity
+      state_class: measurement
+ 
+  # --- ДВУИЧНИ СЕНЗОРИ (Сензори с Две състояния - ДА/НЕ) ---
+  binary_sensor:
+    # От Платка 2 (Спалня)
+    - name: "Bedroom Motion"
+      unique_id: bedroom_motion_pir
+      state_topic: "home/bedroom/motion"
+      payload_on: "ON"
+      payload_off: "OFF"
+      device_class: motion
+ 
+  # --- ОСВЕТЛЕНИЕ ---
+  light:
+    # От Платка 1 (Всекидневна)
+    - name: "Smart LED"
+      unique_id: livingroom_smart_led
+      command_topic: "home/livingroom/led/set"
+      payload_on: "ON"
+      payload_off: "OFF"
+      optimistic: true
+ 
+  # --- ЗАЩИТА / ЩОРИ (Всичко, което се отваря и затваря) ---
+  cover:
+    # От Платка 1 (Всекидневна)
+    - name: "Smart Blinds"
+      unique_id: livingroom_smart_blinds
+      command_topic: "home/livingroom/blinds/set"
+      state_topic: "home/livingroom/blinds/state"
+      payload_open: "OPEN"
+      payload_close: "CLOSE"
+      optimistic: false
+ 
+  # --- ПРЕВКЛЮЧВАТЕЛИ / РЕЛЕТА ---
+  switch:
+    # От Платка 2 (Спалня)
+    - name: "Heater Relay"
+      unique_id: bedroom_heater_relay
+      command_topic: "home/bedroom/relay1/set"
+      payload_on: "ON"
+      payload_off: "OFF"
+      optimistic: true
+      icon: "mdi:radiator"
+ 
+    - name: "Alarm Relay"
+      unique_id: bedroom_alarm_relay
+      command_topic: "home/bedroom/relay2/set"
+      payload_on: "ON"
+      payload_off: "OFF"
+      optimistic: true
+      icon: "mdi:bell-ring"

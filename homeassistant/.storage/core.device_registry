@@ -1,0 +1,14 @@
+{
+  "version": 1,
+  "minor_version": 12,
+  "key": "core.device_registry",
+  "data": {
+    "devices": [
+      {"area_id":null,"config_entries":["01KSW45M7TY1KC10JV9D2QP5XF"],"config_entries_subentries":{"01KSW45M7TY1KC10JV9D2QP5XF":[null]},"configuration_url":null,"connections":[],"created_at":"2026-05-30T09:41:45.340601+00:00","disabled_by":null,"entry_type":"service","hw_version":null,"id":"bbbee2092d3e1447a034c9f1cad11af0","identifiers":[["sun","01KSW45M7TY1KC10JV9D2QP5XF"]],"labels":[],"manufacturer":null,"model":null,"model_id":null,"modified_at":"2026-05-30T09:41:45.340641+00:00","name_by_user":null,"name":"Sun","primary_config_entry":"01KSW45M7TY1KC10JV9D2QP5XF","serial_number":null,"sw_version":null,"via_device_id":null},
+      {"area_id":null,"config_entries":["01KSW45MPF62V8R2VX38607K93"],"config_entries_subentries":{"01KSW45MPF62V8R2VX38607K93":[null]},"configuration_url":"homeassistant://config/backup","connections":[],"created_at":"2026-05-30T09:41:45.855959+00:00","disabled_by":null,"entry_type":"service","hw_version":null,"id":"8fa3dafc84699a076e967690679907eb","identifiers":[["backup","backup_manager"]],"labels":[],"manufacturer":"Home Assistant","model":"Home Assistant Backup","model_id":null,"modified_at":"2026-05-30T09:41:45.856046+00:00","name_by_user":null,"name":"Backup","primary_config_entry":"01KSW45MPF62V8R2VX38607K93","serial_number":null,"sw_version":"2026.5.4","via_device_id":null},
+      {"area_id":null,"config_entries":["01KSW4NTN68E3XT0BZG3EBYZ69"],"config_entries_subentries":{"01KSW4NTN68E3XT0BZG3EBYZ69":[null]},"configuration_url":"https://www.met.no/en","connections":[],"created_at":"2026-05-30T09:50:36.624072+00:00","disabled_by":null,"entry_type":"service","hw_version":null,"id":"88f0a5356bd1c7513f92a83c71fb830a","identifiers":[["met","01KSW4NTN68E3XT0BZG3EBYZ69"]],"labels":[],"manufacturer":"Met.no","model":"Forecast","model_id":null,"modified_at":"2026-05-30T09:50:36.624176+00:00","name_by_user":null,"name":"Forecast","primary_config_entry":"01KSW4NTN68E3XT0BZG3EBYZ69","serial_number":null,"sw_version":null,"via_device_id":null},
+      {"area_id":null,"config_entries":["01KSW4NV239N3PW053DBA63SNR"],"config_entries_subentries":{"01KSW4NV239N3PW053DBA63SNR":[null]},"configuration_url":null,"connections":[],"created_at":"2026-05-30T09:50:36.732580+00:00","disabled_by":null,"entry_type":"service","hw_version":null,"id":"cfa038c0459717132ebc09974d3e3183","identifiers":[["google_translate","01KSW4NV239N3PW053DBA63SNR"]],"labels":[],"manufacturer":"Google","model":"Google Translate TTS","model_id":null,"modified_at":"2026-05-30T09:50:36.732620+00:00","name_by_user":null,"name":"Google Преводач en com","primary_config_entry":"01KSW4NV239N3PW053DBA63SNR","serial_number":null,"sw_version":null,"via_device_id":null}
+    ],
+    "deleted_devices": []
+  }
+}

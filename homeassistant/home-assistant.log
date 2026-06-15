@@ -1,0 +1,8 @@
+2026-06-11 10:42:59.008 WARNING (Recorder) [homeassistant.components.recorder.util] The system could not validate that the sqlite3 database at //config/home-assistant_v2.db was shutdown cleanly
+2026-06-11 10:42:59.256 WARNING (Recorder) [homeassistant.components.recorder.util] Ended unfinished session (id=21 from 2026-06-11 10:39:22.816330)
+2026-06-11 10:43:12.529 ERROR (MainThread) [homeassistant.components.mqtt.client] Failed to connect to MQTT server due to exception: timed out
+2026-06-12 10:13:55.943 WARNING (MainThread) [homeassistant.helpers.entity] Updating state for sun.sun (<class 'homeassistant.components.sun.entity.Sun'>) took 0.419 seconds. Please create a bug report at https://github.com/home-assistant/core/issues?q=is%3Aopen+is%3Aissue+label%3A%22integration%3A+sun%22
+2026-06-13 13:57:01.157 ERROR (MainThread) [metno] Access to https://aa015h6buqvih86i1.api.met.no/weatherapi/locationforecast/2.0/complete returned error 'ClientConnectorDNSError'
+2026-06-13 13:57:03.402 ERROR (MainThread) [homeassistant.components.met.coordinator] Error fetching met data: Update of data from the web site failed: 
+2026-06-13 17:03:09.274 ERROR (MainThread) [metno] Access to https://aa015h6buqvih86i1.api.met.no/weatherapi/locationforecast/2.0/complete returned error 'ClientConnectorDNSError'
+2026-06-13 17:03:10.323 ERROR (MainThread) [homeassistant.components.met.coordinator] Error fetching met data: Update of data from the web site failed: 

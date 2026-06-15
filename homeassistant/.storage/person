@@ -1,0 +1,15 @@
+{
+  "version": 2,
+  "minor_version": 1,
+  "key": "person",
+  "data": {
+    "items": [
+      {
+        "id": "simon_daniel_manev",
+        "name": "Simon-Daniel Manev",
+        "user_id": "dacc9f98485741d0a2e423b990f66d80",
+        "device_trackers": []
+      }
+    ]
+  }
+}
